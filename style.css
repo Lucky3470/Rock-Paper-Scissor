@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+.game {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    width: 380px;
+}
+
+.hands {
+    display: flex;
+    justify-content: space-between;
+    font-size: 70px;
+    margin: 20px 0;
+}
+
+.hand {
+    transition: transform 0.2s;
+}
+
+.shake {
+    animation: shake 0.6s ease-in-out infinite;
+}
+
+@keyframes shake {
+    0% { transform: rotate(0deg); }
+    25% { transform: rotate(10deg); }
+    50% { transform: rotate(-10deg); }
+    75% { transform: rotate(10deg); }
+    100% { transform: rotate(0deg); }
+}
+
+.choices button {
+    font-size: 40px;
+    padding: 15px;
+    margin: 10px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+#status {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
